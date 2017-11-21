@@ -1,6 +1,4 @@
 # General
-
-
 * App
   * NavBar
   * Splash Page
@@ -9,8 +7,6 @@
 
 
 # SessionForm
-
-
   *loginForm 
   *signupForm
 ---
