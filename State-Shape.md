@@ -1,7 +1,7 @@
 ## KICSTARTER Sample State Shape
 ````
 {
-  entities:{
+  entities: {
     users: {
       32: {
         id: 32,
