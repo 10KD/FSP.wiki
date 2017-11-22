@@ -7,9 +7,9 @@
 ## API Endpoints
 
 `USERS`
-* `GET /Api/Users`
-* `POST /Api/Users`
+* `GET /api/users`
+* `POST /api/users`
 
 `SESSION`
-* `POST /Api/Session`
-* `DELETE /Api/Session`
+* `POST /api/session`
+* `DELETE /api/session`
