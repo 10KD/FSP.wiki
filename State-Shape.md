@@ -1,4 +1,4 @@
-##KICSTARTER Sample State Shape
+## KICSTARTER Sample State Shape
 ````
 {
   entities:{
